@@ -3,9 +3,9 @@ name: Semgrep code scanning
 # Scans the code with Semgrep and uploads the result as SARIF to GitHub code scanning, next to the CodeQL default setup.
 on:
   push:
-    branches: [frontend_rewrite]
+    branches: [master, frontend_rewrite]
   pull_request:
-    branches: [frontend_rewrite]
+    branches: [master, frontend_rewrite]
   schedule:
     - cron: "23 3 * * 1"
   workflow_dispatch:
